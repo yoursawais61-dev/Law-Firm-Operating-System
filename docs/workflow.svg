@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Law Firm Operating System workflow</title>
+  <desc id="desc">Three connected stages: intake, document tracking, and staff review.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e31"/><stop offset="1" stop-color="#214959"/></linearGradient>
+    <linearGradient id="card" x2="0" y2="1"><stop stop-color="#29485b"/><stop offset="1" stop-color="#192e40"/></linearGradient>
+  </defs>
+  <rect width="960" height="320" rx="22" fill="url(#bg)"/>
+  <g fill="none" stroke="#6bd5c4" opacity=".16">
+    <path d="M0 260 Q240 120 480 250 T960 180"/>
+    <path d="M0 280 Q240 140 480 270 T960 200"/>
+    <path d="M0 300 Q240 160 480 290 T960 220"/>
+  </g>
+  <text x="36" y="42" fill="#8ce2d3" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">PRACTICE WORKFLOW</text>
+  <path id="flow" d="M260 158 H375 M585 158 H700" stroke="#70cdbd" stroke-width="3" stroke-dasharray="7 8" fill="none"/>
+  <g fill="#8ce2d3">
+    <circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" path="M260 158 H375"/></circle>
+    <circle r="5"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M585 158 H700"/></circle>
+  </g>
+  <g fill="url(#card)" stroke="#4d7281">
+    <rect x="36" y="66" width="224" height="216" rx="16"/>
+    <rect x="368" y="66" width="224" height="216" rx="16"/>
+    <rect x="700" y="66" width="224" height="216" rx="16"/>
+  </g>
+  <g fill="none" stroke="#8ce2d3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="62" y="91" width="53" height="66" rx="7"/><circle cx="88" cy="111" r="8"/><path d="M73 137 Q88 119 103 137 M73 146 H103"/>
+    <path d="M396 105 H418 L426 113 H460 V155 H396 Z M404 125 H451 M404 137 H440"/>
+    <path d="M734 95 H775 V155 H734 Z M744 111 H765 M744 122 H757 M747 140 L754 147 L769 132"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#f1f7fa" font-size="22" font-weight="bold">
+    <text x="62" y="193">01  Intake</text><text x="394" y="193">02  Documents</text><text x="726" y="193">03  Review</text>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#b8ced8" font-size="15">
+    <text x="62" y="222">Capture case details</text><text x="62" y="243">and missing fields.</text>
+    <text x="394" y="222">Track requests and</text><text x="394" y="243">collection progress.</text>
+    <text x="726" y="222">Prepare a human</text><text x="726" y="243">staff handoff.</text>
+  </g>
+</svg>
