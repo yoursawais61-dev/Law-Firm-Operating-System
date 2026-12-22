@@ -1,0 +1,254 @@
+{
+  "tasks": [
+    {
+      "id": "demo-1",
+      "title": "Intake Questionnaire Re-Entry into Form I-130 / I-485",
+      "role": "Legal Assistant",
+      "category": "Form Prep & Data Entry",
+      "frequency": "daily",
+      "minutes": 45,
+      "bottleneck": "Staff manually re-types 50+ biographical fields from scanned client intake sheets into disparate USCIS PDF templates. High risk of transposition typos.",
+      "requirement": "Unified digital intake questionnaire that populates core biographical data once and maps to USCIS form schemas.",
+      "handoff": "Attorney must personally review inadmissibility/criminal questionnaire sections and approve final petition packet before client signature.",
+      "createdAt": "2026-10-10"
+    },
+    {
+      "id": "demo-2",
+      "title": "Calendar Ping-Pong for Initial Client Consultations",
+      "role": "Intake Coordinator",
+      "category": "Scheduling & Calendar",
+      "frequency": "daily",
+      "minutes": 30,
+      "bottleneck": "Intake staff exchanges 4-6 back-and-forth emails per prospect trying to find mutually agreeable 45-minute attorney consultation slots.",
+      "requirement": "Self-service scheduling portal tied to attorney calendar with built-in intake screening questionnaire.",
+      "handoff": "Intake manager must run an adverse-party conflict check before the consultation booking is finalized.",
+      "createdAt": "2026-10-11"
+    },
+    {
+      "id": "demo-3",
+      "title": "Document Chasing & Missing Translation Follow-ups",
+      "role": "Paralegal",
+      "category": "Document Collection",
+      "frequency": "daily",
+      "minutes": 60,
+      "bottleneck": "Paralegals spend an hour every morning manually emailing clients for missing birth certificate translations, W-2s, and clear passport photos.",
+      "requirement": "Client checklist tracker with automated outstanding-item summaries and draft reminders for staff review.",
+      "handoff": "Paralegal must verify certified translation accuracy; attorney must confirm civil record meets Department of State reciprocity schedule.",
+      "createdAt": "2026-10-11"
+    },
+    {
+      "id": "demo-4",
+      "title": "Physical Receipt Notice & Priority Date Docketing",
+      "role": "Case Manager",
+      "category": "Case Administration",
+      "frequency": "weekly",
+      "minutes": 90,
+      "bottleneck": "Paper Form I-797C receipt notices arrive in bulk; staff manually types receipt numbers, priority dates, and deadlines into spreadsheet calendars.",
+      "requirement": "Barcode scanner / OCR intake that matches receipt notices to client files and populates docket dates.",
+      "handoff": "Supervising attorney reviews receipt notice to ensure USCIS acknowledged proper immigrant visa preference category.",
+      "createdAt": "2026-10-12"
+    },
+    {
+      "id": "demo-5",
+      "title": "Answering Repetitive Case Status Phone Inquiries",
+      "role": "Legal Assistant",
+      "category": "Client Status Updates",
+      "frequency": "daily",
+      "minutes": 50,
+      "bottleneck": "Answering 10-15 daily phone calls from anxious clients asking for updates when USCIS normal processing times have not elapsed.",
+      "requirement": "Self-serve client status portal showing current stage and official USCIS processing window benchmarks.",
+      "handoff": "Any unexpected RFE (Request for Evidence) or Notice of Intent to Deny requires immediate attorney conference.",
+      "createdAt": "2026-10-12"
+    },
+    {
+      "id": "demo-6",
+      "title": "Monthly Trust Accounting & Retainer Installment Billing",
+      "role": "Billing & Finance",
+      "category": "Billing & Retainers",
+      "frequency": "monthly",
+      "minutes": 240,
+      "bottleneck": "Billing clerk manually calculates filing fee disbursements, translation invoices, and milestone payment schedules for 60+ active retainers.",
+      "requirement": "Automated legal billing ledger tied to case milestones with automated trust disbursement tracking.",
+      "handoff": "Managing partner must review and sign off on monthly IOLTA trust account reconciliation and fee adjustments.",
+      "createdAt": "2026-10-13"
+    }
+  ],
+  "intake": {
+    "caseId": "SYN-2026-0842",
+    "caseType": "Immediate Relative Petition (Form I-130 / I-485)",
+    "petitionerName": "Carlos Mendoza (Synthetic)",
+    "petitionerStatus": "U.S. Citizen (Birth)",
+    "petitionerPhone": "(555) 234-5678",
+    "petitionerEmail": "carlos.mendoza.synthetic@example.com",
+    "petitionerIncome": 88000,
+    "beneficiaryName": "Sofia Morales (Synthetic)",
+    "beneficiaryNationality": "Mexico",
+    "beneficiaryPassport": "MEX-98765432",
+    "marriageDate": "2023-04-18",
+    "marriageLocation": "Austin, TX",
+    "hasInadmissibilityIssues": false,
+    "notes": "Client completed initial intake. Retainer executed. Document gathering phase in progress for concurrent filing.",
+    "updatedAt": "2026-10-15T15:34:39.535Z"
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "title": "Petitioner Proof of U.S. Citizenship (U.S. Passport or Certificate)",
+      "category": "Petitioner Evidence",
+      "status": "verified",
+      "notes": "Original passport verified in person.",
+      "updatedAt": "2026-10-15T15:34:39.540Z"
+    },
+    {
+      "id": "doc-2",
+      "title": "Beneficiary Valid Foreign Passport & Form I-94 Arrival Record",
+      "category": "Beneficiary Identity",
+      "status": "verified",
+      "notes": "Unexpired foreign passport and valid B-2 admission I-94 on file."
+    },
+    {
+      "id": "doc-3",
+      "title": "Certified Official Marriage Certificate",
+      "category": "Civil Records",
+      "status": "verified",
+      "notes": "Certified copy from Travis County clerk received."
+    },
+    {
+      "id": "doc-4",
+      "title": "Beneficiary Certified Foreign Birth Certificate",
+      "category": "Civil Records",
+      "status": "needs_translation",
+      "notes": "Foreign long-form birth certificate received in Spanish; requires certified English translation pursuant to 8 CFR 103.2(b)(3)."
+    },
+    {
+      "id": "doc-5",
+      "title": "Certified English Translation of Foreign Birth Certificate",
+      "category": "Civil Records",
+      "status": "missing",
+      "notes": "Awaiting certified translation certificate signed by competent translator."
+    },
+    {
+      "id": "doc-6",
+      "title": "Form I-864 Affidavit of Support & IRS Tax Transcripts (Most Recent Tax Year)",
+      "category": "Financial Evidence",
+      "status": "missing",
+      "notes": "Need 2025 IRS Tax Return Transcript or Form 1040 + W-2s."
+    },
+    {
+      "id": "doc-7",
+      "title": "Bona Fide Marriage Evidence (Joint Lease, Joint Bank Statements)",
+      "category": "Relationship Proof",
+      "status": "verified",
+      "notes": "Joint residential apartment lease and joint checking statement on file."
+    }
+  ],
+  "certification": {
+    "reviewerName": "Managing Attorney Victoria Vance",
+    "notes": "Verified all civil records meet State Dept reciprocity schedule.",
+    "caseId": "SYN-2026-0842",
+    "certifiedAt": "2026-10-15T15:34:38.749Z"
+  },
+  "docket": {
+    "notices": [
+      {
+        "id": "docket-1792078478756",
+        "caseId": "SYN-2026-0842",
+        "receiptNumber": "IOE0948213499",
+        "formNumber": "Form I-131",
+        "formTitle": "Form I-131",
+        "petitioner": "Carlos Mendoza (Synthetic)",
+        "beneficiary": "Sofia Morales (Synthetic)",
+        "noticeDate": "2026-08-20",
+        "priorityDate": "2026-08-20",
+        "serviceCenter": "Electronic Immigration System (ELIS)",
+        "classPreference": "Immediate Relative Petition",
+        "currentStage": "Notice Received",
+        "stageIndex": 1,
+        "rfe": null,
+        "notes": "",
+        "updatedAt": "2026-10-15T15:34:38.756Z"
+      },
+      {
+        "id": "docket-1",
+        "caseId": "SYN-2026-0842",
+        "receiptNumber": "IOE0948213401",
+        "formNumber": "Form I-130",
+        "formTitle": "Petition for Alien Relative",
+        "petitioner": "Carlos Mendoza (Synthetic)",
+        "beneficiary": "Sofia Morales (Synthetic)",
+        "noticeDate": "2026-08-15",
+        "priorityDate": "2026-08-12",
+        "serviceCenter": "National Benefits Center",
+        "classPreference": "Immediate Relative - Spouse of U.S. Citizen (IR-1/CR-1)",
+        "currentStage": "RFE Issued",
+        "stageIndex": 3,
+        "rfe": {
+          "rfeTitle": "Original Marriage Certificate Inspection",
+          "noticeDate": "2026-09-15",
+          "statutoryDays": 87,
+          "dueDate": "2026-12-11",
+          "citation": "8 CFR § 103.2(b)(8) & 8 CFR § 103.2(b)(13)",
+          "requiredItems": [
+            "Responsive civil records and evidence"
+          ],
+          "responseStatus": "Drafting Response"
+        },
+        "notes": "Official Form I-797C Notice of Action received. Class confirmed as Immediate Relative Spouse.",
+        "updatedAt": "2026-10-15T15:34:38.762Z"
+      },
+      {
+        "id": "docket-2",
+        "caseId": "SYN-2026-0842",
+        "receiptNumber": "IOE0948213402",
+        "formNumber": "Form I-485",
+        "formTitle": "Application to Register Permanent Residence or Adjust Status",
+        "petitioner": "Carlos Mendoza (Sponsor)",
+        "beneficiary": "Sofia Morales (Applicant)",
+        "noticeDate": "2026-08-15",
+        "priorityDate": "2026-08-12",
+        "serviceCenter": "National Benefits Center",
+        "classPreference": "Section 245(a) Adjustment of Status",
+        "currentStage": "RFE Issued",
+        "stageIndex": 3,
+        "rfe": {
+          "rfeTitle": "Form I-864 Tax Transcripts & Certified Translation of Foreign Birth Certificate",
+          "noticeDate": "2026-09-10",
+          "statutoryDays": 87,
+          "dueDate": "2026-12-07",
+          "citation": "8 CFR § 103.2(b)(8) & 8 CFR § 103.2(b)(13)",
+          "requiredItems": [
+            "Petitioner 2025 IRS Tax Return Transcript or Form 1040 + W-2s",
+            "Certified English Translation of Beneficiary Birth Certificate with translator competence certificate"
+          ],
+          "responseStatus": "Drafting Response"
+        },
+        "notes": "Form I-797E Request for Evidence issued by NBC regarding financial sponsorship and civil translation.",
+        "updatedAt": "2026-09-12"
+      },
+      {
+        "id": "docket-3",
+        "caseId": "SYN-2026-0842",
+        "receiptNumber": "IOE0948213403",
+        "formNumber": "Form I-765",
+        "formTitle": "Application for Employment Authorization (EAD)",
+        "petitioner": "N/A (Self-Application)",
+        "beneficiary": "Sofia Morales (Applicant)",
+        "noticeDate": "2026-08-15",
+        "priorityDate": "2026-08-12",
+        "serviceCenter": "National Benefits Center",
+        "classPreference": "Category (c)(9) - Pending Adjustment of Status",
+        "currentStage": "Biometrics Completed",
+        "stageIndex": 2,
+        "rfe": null,
+        "notes": "Form I-765 fee receipt confirmed; biometrics captured at Austin ASC.",
+        "updatedAt": "2026-09-02"
+      }
+    ],
+    "certification": {
+      "reviewerName": "Managing Attorney Victoria Vance",
+      "notes": "Verified all docket notice dates and locked 87-day RFE response into master calendar.",
+      "caseId": "SYN-2026-0842",
+      "certifiedAt": "2026-10-15T15:34:38.767Z"
+    }
+  }
+}

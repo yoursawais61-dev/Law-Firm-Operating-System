@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <!-- Background Radial Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#1E2E48" />
+      <stop offset="55%" stop-color="#0F1B2E" />
+      <stop offset="100%" stop-color="#080E1A" />
+    </radialGradient>
+
+    <!-- Metallic Prestige Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCEFD2" />
+      <stop offset="25%" stop-color="#E5C795" />
+      <stop offset="60%" stop-color="#C5A880" />
+      <stop offset="85%" stop-color="#A17B45" />
+      <stop offset="100%" stop-color="#6F5025" />
+    </linearGradient>
+
+    <!-- Warm Highlight Gradient -->
+    <linearGradient id="goldHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7" />
+      <stop offset="100%" stop-color="#DFBA84" />
+    </linearGradient>
+
+    <!-- Subtle Drop Shadow Filter -->
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1" flood-color="#000000" flood-opacity="0.65" />
+      <feDropShadow dx="0" dy="0" stdDeviation="1.5" flood-color="#E5C795" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Squircle Emblem Base -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="1.75" />
+
+  <!-- Inner Subtle Accent Border -->
+  <rect x="4.5" y="4.5" width="55" height="55" rx="11.5" fill="none" stroke="#C5A880" stroke-width="0.5" stroke-opacity="0.3" />
+
+  <!-- Scales of Justice Vector Emblem -->
+  <g filter="url(#goldGlow)">
+    <!-- Finial Diamond at Top of Central Mast -->
+    <polygon points="32,9.5 34.5,13.5 32,15 29.5,13.5" fill="url(#goldHighlight)" />
+
+    <!-- Central Mast/Pillar -->
+    <line x1="32" y1="14" x2="32" y2="50" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Pillar Base / Pedestal -->
+    <path d="M22 52.5 L42 52.5 M25 50 L39 50" stroke="url(#goldGrad)" stroke-width="2.2" stroke-linecap="round" />
+    <ellipse cx="32" cy="49" rx="5" ry="1.5" fill="url(#goldHighlight)" />
+
+    <!-- Main Crossbeam (Slightly tapered architectural arch) -->
+    <path d="M12 21.5 Q32 18.5 52 21.5" fill="none" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" />
+    <!-- Center Beam Pivot Ring -->
+    <circle cx="32" cy="20" r="2.4" fill="url(#goldHighlight)" stroke="#6F5025" stroke-width="0.5" />
+
+    <!-- LEFT SCALE SUSPENSION & PAN -->
+    <!-- Pivot Knobs -->
+    <circle cx="12" cy="22" r="1.3" fill="url(#goldHighlight)" />
+    <!-- Suspension Chains -->
+    <line x1="12" y1="22" x2="7.5" y2="34" stroke="url(#goldGrad)" stroke-width="1" stroke-linecap="round" />
+    <line x1="12" y1="22" x2="16.5" y2="34" stroke="url(#goldGrad)" stroke-width="1" stroke-linecap="round" />
+    <!-- Left Pan -->
+    <path d="M6 34.5 Q12 40.5 18 34.5 Z" fill="url(#goldGrad)" stroke="url(#goldHighlight)" stroke-width="0.75" />
+
+    <!-- RIGHT SCALE SUSPENSION & PAN -->
+    <!-- Pivot Knobs -->
+    <circle cx="52" cy="22" r="1.3" fill="url(#goldHighlight)" />
+    <!-- Suspension Chains -->
+    <line x1="52" y1="22" x2="47.5" y2="34" stroke="url(#goldGrad)" stroke-width="1" stroke-linecap="round" />
+    <line x1="52" y1="22" x2="56.5" y2="34" stroke="url(#goldGrad)" stroke-width="1" stroke-linecap="round" />
+    <!-- Right Pan -->
+    <path d="M46 34.5 Q52 40.5 58 34.5 Z" fill="url(#goldGrad)" stroke="url(#goldHighlight)" stroke-width="0.75" />
+
+    <!-- Small Law Stars for Prestige (Top Left & Top Right) -->
+    <circle cx="15" cy="13" r="0.8" fill="url(#goldHighlight)" opacity="0.6" />
+    <circle cx="49" cy="13" r="0.8" fill="url(#goldHighlight)" opacity="0.6" />
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "immigration-law-firm-os",
+  "version": "1.0.0",
+  "description": "Immigration Law Firm Manual Work Elimination System - Full Stack Operational System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/discovery_workbench.test.js && node tests/intake_workflow.test.js && node tests/form_mapping.test.js && node tests/docketing_workflow.test.js && node tests/pdf_generation.test.js && node --test tests/client_portal.test.js && node tests/api_server.test.js && node tests/local_security.test.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pdf-lib": "^1.17.1"
+  }
+}

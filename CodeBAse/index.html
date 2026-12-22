@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lexis & Mendoza Immigration Law Group — Operating System</title>
+  
+  <!-- Prestige Legal Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  
+  <!-- Prestige Legal Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Navigation & Law Firm Identity Header -->
+  <header class="top-header">
+    <div class="header-content">
+      <div class="header-branding">
+        <div class="firm-seal-row">
+          <span class="firm-seal-icon">⚖️</span>
+          <span class="brand-badge">LEXIS &amp; MENDOZA IMMIGRATION GROUP</span>
+        </div>
+        <h1 class="firm-title">Practice Operating System</h1>
+        <p class="subtitle">Manual Work Elimination &bull; Deterministic Capabilities &bull; Human Review Oversight</p>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="header-navigation-tabs" aria-label="Operating System Modules">
+        <button type="button" id="tab-discovery-btn" class="nav-tab-btn active" data-tab="discovery-view">
+          <span class="tab-icon">🔍</span>
+          <span class="tab-text">1. Discovery Audit</span>
+        </button>
+        <button type="button" id="tab-intake-btn" class="nav-tab-btn" data-tab="intake-view">
+          <span class="tab-icon">📑</span>
+          <span class="tab-text">2. Intake &amp; Documents</span>
+        </button>
+        <button type="button" id="tab-forms-btn" class="nav-tab-btn" data-tab="forms-view">
+          <span class="tab-icon">📋</span>
+          <span class="tab-text">3. Form Mapping &amp; Packet</span>
+        </button>
+        <button type="button" id="tab-docket-btn" class="nav-tab-btn" data-tab="docket-view">
+          <span class="tab-icon">⏱️</span>
+          <span class="tab-text">4. Docketing &amp; Deadlines</span>
+        </button>
+        <button type="button" id="tab-portal-btn" class="nav-tab-btn" data-tab="portal-view">
+          <span class="tab-icon">👤</span>
+          <span class="tab-text">5. Client Portal</span>
+        </button>
+      </nav>
+
+      <!-- Connection Status & Safety Indicators -->
+      <div class="header-meta-group">
+        <div id="backend-status-pill" class="backend-status-pill status-checking" title="Live REST API backend connection status">
+          <span class="status-pulse-dot"></span>
+          <span class="status-text">Probing Server...</span>
+        </div>
+        <div class="header-safety">
+          <span class="safety-pill">🔒 Synthetic Data</span>
+          <span class="safety-pill">⚖️ Human Review Only</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: OPERATIONAL DISCOVERY WORKBENCH                               -->
+  <!-- ===================================================================== -->
+  <main id="discovery-view" class="workbench-layout view-container">
+    
+    <!-- Left Column: Discovery Task Capture Form -->
+    <section class="panel capture-panel" aria-labelledby="capture-heading">
+      <div class="panel-header">
+        <div>
+          <span class="section-badge">MODULE 1.1</span>
+          <h2 id="capture-heading">Log Operational Friction</h2>
+          <p class="panel-desc">Document who performs the work, identify time sinks, and define mandatory human checkpoints.</p>
+        </div>
+        <button type="button" id="load-demo-btn" class="btn btn-secondary">⚡ Load Demo Data</button>
+      </div>
+
+      <div id="validation-alert" class="alert-box alert-warning hidden" role="alert">
+        <strong>⚠️ Incomplete Entry:</strong>
+        <ul id="validation-errors"></ul>
+      </div>
+
+      <form id="task-form" novalidate>
+        <input type="hidden" id="edit-task-id" value="">
+
+        <div class="form-group">
+          <label for="task-title">Task Title / Activity Description <span class="required">*</span></label>
+          <input type="text" id="task-title" name="taskTitle" placeholder="e.g., Re-typing client questionnaire data into Form I-130 / I-485" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="task-role">Law Firm Role Performing Work <span class="required">*</span></label>
+            <select id="task-role" name="taskRole" required>
+              <option value="">-- Select Role --</option>
+              <option value="Intake Coordinator">Intake / Lead Coordinator</option>
+              <option value="Legal Assistant">Legal Assistant</option>
+              <option value="Paralegal">Paralegal</option>
+              <option value="Case Manager">Case Manager</option>
+              <option value="Associate Attorney">Associate Attorney</option>
+              <option value="Partner / Supervising Attorney">Partner / Supervising Attorney</option>
+              <option value="Billing & Finance">Billing & Finance</option>
+              <option value="Marketing & Outreach">Marketing & Outreach</option>
+              <option value="Office Administrator">Office Administrator</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="task-category">Workflow Category <span class="required">*</span></label>
+            <select id="task-category" name="taskCategory" required>
+              <option value="">-- Select Category --</option>
+              <option value="Intake & Screening">Intake & Lead Screening</option>
+              <option value="Scheduling & Calendar">Scheduling & Calendar Ping-Pong</option>
+              <option value="Document Collection">Document Collection & Audit</option>
+              <option value="Form Prep & Data Entry">Form Prep & Data Re-Entry</option>
+              <option value="Client Status Updates">Client Status Communications</option>
+              <option value="Case Administration">Case Administration & Notices</option>
+              <option value="Billing & Retainers">Billing & Fee Retainers</option>
+              <option value="Marketing Operations">Marketing Operations</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Time & Frequency Calculation Box -->
+        <div class="effort-box">
+          <div class="effort-title">⏱️ Time & Frequency Measurement</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="task-frequency">Cadence <span class="required">*</span></label>
+              <select id="task-frequency" name="taskFrequency" required>
+                <option value="daily">Daily (~21.7 working days/mo)</option>
+                <option value="weekly">Weekly (~4.3 weeks/mo)</option>
+                <option value="monthly">Monthly (1x/mo)</option>
+                <option value="per_case">Per Case (~15 active cases/mo)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="task-minutes">Minutes per Occurrence <span class="required">*</span></label>
+              <input type="number" id="task-minutes" name="taskMinutes" min="1" max="1440" placeholder="e.g., 45" required>
+            </div>
+          </div>
+          <div class="effort-calc-result">
+            <span>Estimated Monthly Effort:</span>
+            <strong id="live-monthly-hours">0.0 hrs / month</strong>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="task-bottleneck">The Operational Bottleneck (Why is it slow/painful?) <span class="required">*</span></label>
+          <textarea id="task-bottleneck" name="taskBottleneck" rows="2" placeholder="e.g., Staff manually copies 40 fields from handwritten PDF into 3 different forms, leading to typos and duplicate work." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="task-requirement">Desired System Capability</label>
+          <textarea id="task-requirement" name="taskRequirement" rows="2" placeholder="e.g., Single-entry digital questionnaire mapping directly to USCIS form schemas."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="task-handoff">Mandatory Human Handoff (Where must humans decide?) <span class="required">*</span></label>
+          <textarea id="task-handoff" name="taskHandoff" rows="2" placeholder="e.g., Attorney must personally inspect inadmissibility questions and review final PDF packet before client signs." required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="save-task-btn" class="btn btn-primary">Save Discovery Item</button>
+          <button type="button" id="reset-form-btn" class="btn btn-outline">Cancel / Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Right Column: Operational Impact Dashboard & Task Inventory -->
+    <div class="right-stack">
+      
+      <!-- Metrics Dashboard -->
+      <section class="panel metrics-panel" aria-labelledby="metrics-heading">
+        <div class="panel-header">
+          <div>
+            <span class="section-badge">MODULE 1.2</span>
+            <h2 id="metrics-heading">Firm Operational Drag Overview</h2>
+            <p class="panel-desc">Calculated manual hours lost across departments and firm roles.</p>
+          </div>
+          <div class="panel-header-actions">
+            <button type="button" id="open-audit-btn" class="btn btn-sm btn-gold">📊 Executive Audit Report</button>
+            <span class="total-hours-pill" id="total-hours-badge">0.0 Total Hours / Mo</span>
+          </div>
+        </div>
+
+        <div class="metric-cards">
+          <div class="metric-card">
+            <span class="metric-val" id="metric-task-count">0</span>
+            <span class="metric-label">Tasks Logged</span>
+          </div>
+          <div class="metric-card metric-danger">
+            <span class="metric-val" id="metric-monthly-hours">0.0</span>
+            <span class="metric-label">Monthly Hours Lost</span>
+          </div>
+          <div class="metric-card metric-warning">
+            <span class="metric-val" id="metric-top-category">—</span>
+            <span class="metric-label">Top Time Sink</span>
+          </div>
+          <div class="metric-card metric-info">
+            <span class="metric-val" id="metric-roles-count">0</span>
+            <span class="metric-label">Roles Impacted</span>
+          </div>
+        </div>
+
+        <!-- Category Hours Breakdown -->
+        <div class="breakdown-container">
+          <div class="breakdown-title">Hours by Practice Category</div>
+          <div id="category-breakdown-list" class="breakdown-bars">
+            <div class="empty-breakdown">No tasks recorded yet. Load demo data to view distribution.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Task Inventory -->
+      <section class="panel inventory-panel" aria-labelledby="inventory-heading">
+        <div class="panel-header">
+          <div>
+            <span class="section-badge">MODULE 1.3</span>
+            <h2 id="inventory-heading">Task Inventory &amp; Operational Evidence</h2>
+            <p class="panel-desc">Search, filter, and inspect operational observations.</p>
+          </div>
+          <div class="inventory-controls">
+            <button type="button" id="export-json-btn" class="btn btn-sm btn-secondary">📥 Export JSON</button>
+            <label for="import-json-input" class="btn btn-sm btn-outline file-label">📤 Import JSON</label>
+            <input type="file" id="import-json-input" accept=".json" class="hidden">
+            <button type="button" id="clear-all-btn" class="btn btn-sm btn-danger">🗑️ Clear All</button>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="filter-item search-item">
+            <input type="text" id="search-input" placeholder="🔍 Search tasks, bottlenecks, handoffs...">
+          </div>
+          <div class="filter-item">
+            <select id="filter-role">
+              <option value="">All Roles</option>
+              <option value="Intake Coordinator">Intake Coordinator</option>
+              <option value="Legal Assistant">Legal Assistant</option>
+              <option value="Paralegal">Paralegal</option>
+              <option value="Case Manager">Case Manager</option>
+              <option value="Associate Attorney">Associate Attorney</option>
+              <option value="Partner / Supervising Attorney">Partner / Supervising Attorney</option>
+              <option value="Billing & Finance">Billing & Finance</option>
+            </select>
+          </div>
+          <div class="filter-item">
+            <select id="filter-category">
+              <option value="">All Categories</option>
+              <option value="Intake & Screening">Intake & Screening</option>
+              <option value="Scheduling & Calendar">Scheduling & Calendar</option>
+              <option value="Document Collection">Document Collection</option>
+              <option value="Form Prep & Data Entry">Form Prep & Data Entry</option>
+              <option value="Client Status Updates">Client Status Updates</option>
+              <option value="Case Administration">Case Administration</option>
+              <option value="Billing & Retainers">Billing & Retainers</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Task List Items -->
+        <div id="task-list-container" class="task-list">
+          <div class="empty-state">No operational tasks found. Fill out the form or click "⚡ Load Demo Data" above.</div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: CLIENT INTAKE & DOCUMENT COLLECTION ENGINE                    -->
+  <!-- ===================================================================== -->
+  <main id="intake-view" class="view-container hidden">
+    <!-- Synthetic Case Banner -->
+    <div class="case-banner">
+      <div class="case-banner-main">
+        <div class="case-status-badge">ACTIVE PETITION DOSSIER</div>
+        <h2 class="case-title">Immediate Relative Petition (Form I-130 / I-485 Adjustment of Status)</h2>
+        <div class="case-meta">
+          <span><strong>Case ID:</strong> <span id="banner-case-id">SYN-2026-0842</span></span>
+          <span><strong>Petitioner:</strong> <span id="banner-petitioner">Carlos Mendoza (USC)</span></span>
+          <span><strong>Beneficiary:</strong> <span id="banner-beneficiary">Sofia Morales (Foreign Spouse)</span></span>
+          <span><strong>Jurisdiction:</strong> USCIS National Benefits Center</span>
+        </div>
+      </div>
+      <div class="case-banner-actions">
+        <button type="button" id="reset-intake-demo-btn" class="btn btn-sm btn-secondary">⚡ Reset Demo Case</button>
+        <button type="button" id="return-to-discovery-btn" class="btn btn-sm btn-outline">← Back to Audit</button>
+      </div>
+    </div>
+
+    <div class="intake-two-col-layout">
+      <!-- Left Column: Synthetic Intake Profile -->
+      <section class="panel intake-panel" aria-labelledby="intake-profile-heading">
+        <div class="panel-header">
+          <div>
+            <span class="section-badge">CAPABILITY 2.1</span>
+            <h2 id="intake-profile-heading">Client Intake Profile</h2>
+            <p class="panel-desc">Single-entry biographical records. Validates required USCIS fields.</p>
+          </div>
+          <span id="intake-status-pill" class="badge badge-success">Valid Record</span>
+        </div>
+
+        <!-- Real-time Intake Alerts -->
+        <div id="intake-alert-box" class="alert-box alert-warning hidden" role="alert">
+          <strong>⚠️ Case Notice &amp; Required Information:</strong>
+          <ul id="intake-alert-list"></ul>
+        </div>
+
+        <form id="intake-form" novalidate>
+          <div class="form-section-header">Petitioner (U.S. Citizen)</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="intake-petitioner-name">Petitioner Full Name <span class="required">*</span></label>
+              <input type="text" id="intake-petitioner-name" required>
+            </div>
+            <div class="form-group">
+              <label for="intake-petitioner-status">Immigration Status <span class="required">*</span></label>
+              <select id="intake-petitioner-status">
+                <option value="U.S. Citizen (Birth)">U.S. Citizen (Birth)</option>
+                <option value="U.S. Citizen (Naturalized)">U.S. Citizen (Naturalized)</option>
+                <option value="Lawful Permanent Resident">Lawful Permanent Resident</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="intake-petitioner-email">Email Address</label>
+              <input type="email" id="intake-petitioner-email">
+            </div>
+            <div class="form-group">
+              <label for="intake-petitioner-phone">Phone Number</label>
+              <input type="text" id="intake-petitioner-phone">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="intake-petitioner-income">Annual Household Income ($ Form I-864 Support)</label>
+            <input type="number" id="intake-petitioner-income" min="0" step="1000">
+          </div>
+
+          <div class="form-section-header">Beneficiary (Foreign Spouse)</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="intake-beneficiary-name">Beneficiary Full Name <span class="required">*</span></label>
+              <input type="text" id="intake-beneficiary-name" required>
+            </div>
+            <div class="form-group">
+              <label for="intake-beneficiary-nationality">Country of Citizenship</label>
+              <input type="text" id="intake-beneficiary-nationality">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="intake-marriage-date">Date of Marriage <span class="required">*</span></label>
+              <input type="date" id="intake-marriage-date" required>
+            </div>
+            <div class="form-group">
+              <label for="intake-marriage-location">Marriage City, State / Country</label>
+              <input type="text" id="intake-marriage-location">
+            </div>
+          </div>
+
+          <div class="form-group inadm-checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="intake-inadmissibility-flag">
+              <span><strong>⚠️ Flag Potential Inadmissibility / Prior Violations</strong> (Triggers Mandatory Attorney Conference)</span>
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label for="intake-notes">Internal Matter Notes</label>
+            <textarea id="intake-notes" rows="2"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="save-intake-btn" class="btn btn-primary">Save &amp; Validate Intake Profile</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Right Column: Document Collection & Translation Grid -->
+      <section class="panel documents-panel" aria-labelledby="documents-heading">
+        <div class="panel-header">
+          <div>
+            <span class="section-badge">CAPABILITY 2.2</span>
+            <h2 id="documents-heading">Document Checklist &amp; Translations</h2>
+            <p class="panel-desc">Tracks civil records, certified translations, and support affidavits.</p>
+          </div>
+          <button type="button" id="add-doc-modal-btn" class="btn btn-sm btn-secondary">+ Add Requirement</button>
+        </div>
+
+        <!-- Checklist Progress Tracker -->
+        <div class="doc-progress-card">
+          <div class="doc-progress-header">
+            <span class="doc-progress-title">Packet Completion Readiness</span>
+            <strong id="doc-progress-percent">0% Verified</strong>
+          </div>
+          <div class="progress-bar-bg">
+            <div id="doc-progress-bar" class="progress-bar-fill" style="width: 0%;"></div>
+          </div>
+          <div class="doc-counts-row">
+            <span class="count-tag tag-verified" id="count-verified">0 Verified</span>
+            <span class="count-tag tag-translation" id="count-translation">0 Needs Translation</span>
+            <span class="count-tag tag-missing" id="count-missing">0 Missing / Requested</span>
+          </div>
+        </div>
+
+        <!-- Document Items List -->
+        <div id="document-checklist-container" class="doc-checklist-list">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </section>
+    </div>
+
+    <!-- Full-Width Bottom Section: Staff Follow-Up Generator with Human Gate -->
+    <section class="panel draft-panel" aria-labelledby="draft-heading">
+      <div class="panel-header">
+        <div>
+          <span class="section-badge">CAPABILITY 2.3</span>
+          <h2 id="draft-heading">Staff Follow-Up Draft Generator</h2>
+          <p class="panel-desc">Deterministic follow-up draft compiled from unverified checklist items.</p>
+        </div>
+        <button type="button" id="refresh-draft-btn" class="btn btn-secondary">🔄 Refresh Draft from Checklist</button>
+      </div>
+
+      <div class="safety-banner-notice">
+        <div class="notice-icon">🛡️</div>
+        <div class="notice-text">
+          <strong>MANDATORY HUMAN APPROVAL GATE:</strong>
+          <p>This draft is deterministically generated for internal staff review. It is never automatically transmitted. Staff must review, verify accuracy, and confirm approval before manual client communication.</p>
+        </div>
+      </div>
+
+      <div class="draft-display-box">
+        <div class="draft-field-row">
+          <label for="draft-subject-input">Subject Line:</label>
+          <input type="text" id="draft-subject-input" readonly>
+        </div>
+        <div class="draft-field-row">
+          <label for="draft-body-textarea">Message Body:</label>
+          <textarea id="draft-body-textarea" rows="11"></textarea>
+        </div>
+      </div>
+
+      <div class="draft-actions-bar">
+        <label class="checkbox-label staff-approval-check">
+          <input type="checkbox" id="staff-reviewed-checkbox">
+          <span><strong>I have personally reviewed and approved this draft communication as authorized firm staff.</strong></span>
+        </label>
+        <button type="button" id="copy-draft-btn" class="btn btn-primary" disabled>📋 Copy Approved Draft to Clipboard</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: FORM FIELD MAPPING & PACKET ASSEMBLY ENGINE                   -->
+  <!-- ===================================================================== -->
+  <main id="forms-view" class="view-container hidden">
+    <!-- Dossier Header Banner -->
+    <div class="case-banner">
+      <div class="case-banner-main">
+        <div class="case-status-badge">USCIS PACKET ASSEMBLY DOSSIER</div>
+        <h2 class="case-title">Form Field Auto-Fill &amp; Consistency Engine</h2>
+        <div class="case-meta">
+          <span><strong>Filing Type:</strong> Concurrent Form I-130 / Form I-485</span>
+          <span><strong>Petitioner:</strong> Carlos Mendoza (USC)</span>
+          <span><strong>Beneficiary:</strong> Sofia Morales (Spouse)</span>
+          <span><strong>USCIS Edition:</strong> 04/01/24 Standard Schemas</span>
+        </div>
+      </div>
+      <div class="case-banner-actions">
+        <button type="button" id="download-official-pdf-btn" class="btn btn-sm btn-gold">📄 Download Official PDF Packet</button>
+        <button type="button" id="export-packet-json-btn" class="btn btn-sm btn-secondary">📥 Export Packet JSON</button>
+        <button type="button" id="return-from-forms-btn" class="btn btn-sm btn-outline">← Back to Intake</button>
+      </div>
+    </div>
+
+    <!-- Packet Readiness & Cross-Form Consistency KPI -->
+    <section class="panel audit-kpi-panel">
+      <div class="panel-header">
+        <div>
+          <span class="section-badge">CAPABILITY 3.1</span>
+          <h2>Cross-Form Consistency &amp; Packet Completeness Audit</h2>
+          <p class="panel-desc">Validates data synchronization across petition forms to prevent USCIS rejection notices.</p>
+        </div>
+      </div>
+      <div id="packet-audit-summary">
+        <!-- Rendered by app.js -->
+      </div>
+    </section>
+
+    <!-- Mapped Form Schemas Grid -->
+    <section class="panel mapping-schemas-panel">
+      <div class="panel-header">
+        <div>
+          <span class="section-badge">CAPABILITY 3.2</span>
+          <h2>USCIS Form Field Schemas Inspection</h2>
+          <p class="panel-desc">Inspect how single-entry intake profile data auto-populates official USCIS parts and fields.</p>
+        </div>
+      </div>
+      <div id="forms-mapping-container" class="forms-two-col-grid">
+        <!-- Rendered by app.js -->
+      </div>
+    </section>
+
+    <!-- Attorney Review & Packet Certification Gate -->
+    <section class="panel cert-panel" id="forms-cert-panel">
+      <div class="panel-header">
+        <div>
+          <span class="section-badge">CAPABILITY 3.3</span>
+          <h2>Attorney Packet Review &amp; Certification Gate</h2>
+          <p class="panel-desc">Strict legal review checkpoint required before client signature and USCIS submission.</p>
+        </div>
+      </div>
+
+      <div id="cert-status-container"></div>
+
+      <div class="safety-banner-notice">
+        <div class="notice-icon">⚖️</div>
+        <div class="notice-text">
+          <strong>SUPERVISING ATTORNEY RESPONSIBILITY:</strong>
+          <p>Automated software never exercises legal judgment. A licensed attorney must verify statutory relationship eligibility, inadmissibility screenings, and civil document reciprocity before filing.</p>
+        </div>
+      </div>
+
+      <div class="cert-form-box">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="attorney-reviewer-name">Reviewing Attorney Name <span class="required">*</span></label>
+            <input type="text" id="attorney-reviewer-name" value="Managing Attorney Victoria Vance (State Bar #240987)" required>
+          </div>
+        </div>
+
+        <div class="draft-actions-bar">
+          <label class="checkbox-label staff-approval-check">
+            <input type="checkbox" id="attorney-cert-check">
+            <span><strong>I certify that I have personally inspected the auto-filled Form I-130 and Form I-485 fields and approved this packet for client signing.</strong></span>
+          </label>
+          <button type="button" id="certify-packet-btn" class="btn btn-gold" disabled>⚖️ Certify Packet for Filing</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 4: USCIS FORM I-797C DOCKETING & RFE STATUTORY DEADLINE ENGINE   -->
+  <!-- ===================================================================== -->
+  <main id="docket-view" class="view-section hidden" aria-labelledby="docket-view-title">
+    <div class="view-intro-banner">
+      <div class="intro-badge-row">
+        <span class="module-number-pill">MODULE 4</span>
+        <span class="module-tag">POST-FILING ADJUDICATION WORKBENCH</span>
+        <span class="module-dossier-tag">DOSSIER: SYN-2026-0842 (CARLOS &amp; SOFIA MENDOZA)</span>
+      </div>
+      <h2 id="docket-view-title" class="module-main-title">USCIS Form I-797C Receipt Notice Docket &amp; Statutory Deadlines</h2>
+      <p class="module-main-desc">Automated receipt ledger, 5-stage adjudication progress tracking, and 87-calendar-day statutory RFE countdown watchdog under 8 CFR § 103.2(b)(8) to eliminate fatal missed-deadline abandonments.</p>
+      
+      <div class="workflow-step-pills">
+        <span class="step-pill active">1. I-797C Notice Logged</span>
+        <span class="step-arrow">&rarr;</span>
+        <span class="step-pill active">2. Priority Date Locked</span>
+        <span class="step-arrow">&rarr;</span>
+        <span class="step-pill active">3. RFE Watchdog Active</span>
+        <span class="step-arrow">&rarr;</span>
+        <span class="step-pill">4. Attorney Docket Certification</span>
+      </div>
+    </div>
+
+    <!-- Panel 1: Aggregate Docket KPI Metrics -->
+    <section class="panel metrics-panel" aria-label="Adjudication and Docket Metrics">
+      <div class="kpi-grid" id="docket-metrics-container">
+        <!-- Rendered by app.js -->
+      </div>
+    </section>
+
+    <!-- Panel 2: Statutory RFE Countdown Watchdog Alert -->
+    <section class="panel rfe-panel" aria-label="Statutory RFE Deadline Watchdog">
+      <div id="rfe-watchdog-container">
+        <!-- Rendered by app.js -->
+      </div>
+    </section>
+
+    <!-- Panel 3: Form I-797C Receipt Notice Ledger -->
+    <section class="panel ledger-panel" aria-label="Receipt Notice Ledger">
+      <div class="panel-header">
+        <div>
+          <span class="section-badge">CAPABILITY 4.1</span>
+          <h2>Form I-797C Notice of Action Ledger</h2>
+          <p class="panel-desc">Official receipt notices issued by the USCIS Lockbox with 13-character tracking IDs and preference classes.</p>
+        </div>
+        <div class="panel-actions-group">
+          <button type="button" id="open-add-notice-modal-btn" class="btn btn-sm btn-gold">➕ Log New I-797C Notice</button>
+          <button type="button" id="reset-docket-btn" class="btn btn-sm btn-outline">↺ Reset Synthetic Docket</button>
+          <button type="button" id="return-from-docket-btn" class="btn btn-sm btn-secondary">&larr; Back to Form Packet</button>
+        </div>
+      </div>
+
+      <div id="docket-notices-container" class="docket-cards-grid">
+        <!-- Rendered by app.js -->
+      </div>
+    </section>
+
+    <!-- Panel 4: Supervising Attorney Docket Certification Gate -->
+    <section class="panel cert-panel" id="docket-cert-panel">
+      <div class="panel-header">
+        <div>
+          <span class="section-badge">CAPABILITY 4.2</span>
+          <h2>Supervising Attorney Docketing &amp; Calendar Certification Gate</h2>
+          <p class="panel-desc">Mandatory professional responsibility sign-off confirming all statutory response deadlines are locked into the firm master calendar.</p>
+        </div>
+      </div>
+
+      <div id="docket-cert-status-container"></div>
+
+      <div class="safety-banner-notice">
+        <div class="notice-icon">⚖️</div>
+        <div class="notice-text">
+          <strong>SUPERVISING ATTORNEY ETHICAL OVERSIGHT:</strong>
+          <p>Failure to respond to a Form I-797E RFE by the statutory deadline causes automatic denial under 8 CFR § 103.2(b)(13). A licensed attorney must personally verify that receipt notices, priority dates, and calculated response deadlines match official USCIS physical notices.</p>
+        </div>
+      </div>
+
+      <div class="cert-form-box">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="attorney-docket-reviewer-name">Reviewing Attorney Name <span class="required">*</span></label>
+            <input type="text" id="attorney-docket-reviewer-name" value="Managing Attorney Victoria Vance (State Bar #240987)" required>
+          </div>
+        </div>
+
+        <div class="draft-actions-bar">
+          <label class="checkbox-label staff-approval-check">
+            <input type="checkbox" id="attorney-docket-cert-check">
+            <span><strong>I certify that I have inspected all Form I-797C receipt notices, verified priority dates and A-Numbers, and confirmed that the 87-day RFE response deadline is docketed on the firm master calendar.</strong></span>
+          </label>
+          <button type="button" id="certify-docket-btn" class="btn btn-gold" disabled>⚖️ Certify Docket &amp; Calendar Entries</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 5: CLIENT-FACING SELF-SERVICE DOCUMENT UPLOAD PORTAL             -->
+  <!-- ===================================================================== -->
+  <main id="portal-view" class="view-section hidden" aria-labelledby="portal-view-title">
+    <div class="portal-welcome-banner">
+      <div class="portal-badge-row">
+        <span class="portal-firm-badge">⚖️ LEXIS &amp; MENDOZA IMMIGRATION LAW GROUP</span>
+        <span class="portal-secure-badge">🔒 256-Bit Encrypted Client Portal</span>
+      </div>
+      <h2 id="portal-view-title" class="portal-main-title">Client Document &amp; Case Onboarding Portal</h2>
+      <p class="portal-sub">Welcome, <strong>Carlos &amp; Sofia Mendoza</strong>. View your marriage petition progress, submit civil documents directly to your legal team, and review official USCIS translation requirements.</p>
+
+      <div class="portal-progress-card" id="portal-progress-banner">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+
+    <div class="portal-layout-grid">
+      <!-- Left Column: Outstanding Action Items & Upload Widget -->
+      <div class="portal-primary-col">
+        <!-- Panel 1: Documents Awaiting Client Action -->
+        <section class="panel portal-panel" aria-label="Action Items Checklist">
+          <div class="panel-header">
+            <div>
+              <span class="section-badge">ACTION REQUIRED</span>
+              <h2>Documents Needed from You</h2>
+              <p class="panel-desc">Submit complete, legible scans of these required civil records to complete your filing packet.</p>
+            </div>
+          </div>
+
+          <div id="portal-action-items-container" class="portal-actions-list">
+            <!-- Rendered by app.js -->
+          </div>
+        </section>
+
+        <!-- Panel 2: Secure Document Upload Widget -->
+        <section class="panel portal-panel" id="portal-upload-card" aria-label="Upload Civil Records">
+          <div class="panel-header">
+            <div>
+              <span class="section-badge">SECURE UPLOAD</span>
+              <h2>Upload Document Scan to Legal Team</h2>
+              <p class="panel-desc">Directly transmit PDF or image files to your paralegal. Eliminates email delays and unencrypted attachments.</p>
+            </div>
+          </div>
+
+          <form id="portal-upload-form" class="portal-form">
+            <div class="form-group">
+              <label for="portal-doc-select">Select Required Document Item <span class="required">*</span></label>
+              <select id="portal-doc-select" required>
+                <!-- Populated by app.js -->
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="portal-file-name">Document File Name / Scan Description <span class="required">*</span></label>
+              <input type="text" id="portal-file-name" placeholder="e.g. Beneficiary_Birth_Cert_Sofia_Morales.pdf" required>
+              <small class="field-hint">PDF, JPG, or PNG files (max 25MB per record)</small>
+            </div>
+
+            <div class="form-group">
+              <label for="portal-upload-notes">Notes for Legal Assistant (Optional)</label>
+              <textarea id="portal-upload-notes" rows="2" placeholder="e.g. Certified copy obtained from Civil Registry in Monterrey."></textarea>
+            </div>
+
+            <div class="portal-attestations">
+              <label class="checkbox-label">
+                <input type="checkbox" id="portal-legible-check" required>
+                <span>I confirm this is a complete, uncropped, legible scan of the official document.</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" id="portal-translation-check">
+                <span>If in a foreign language, certified English translation is attached pursuant to 8 CFR § 103.2(b)(3).</span>
+              </label>
+            </div>
+
+            <div class="portal-submit-row">
+              <button type="submit" class="btn btn-gold">📤 Submit Document to Legal Team</button>
+              <button type="button" id="return-to-staff-btn" class="btn btn-outline">&larr; Return to Firm Staff View</button>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <!-- Right Column: Certified Translation Guidelines & Legal Team Contacts -->
+      <div class="portal-sidebar-col">
+        <!-- Panel 3: Translation Rules Guide & Template -->
+        <section class="panel portal-panel" aria-label="Translation Requirements">
+          <div class="panel-header">
+            <div>
+              <span class="section-badge">8 CFR § 103.2(b)(3)</span>
+              <h2>Certified Translation Requirements</h2>
+              <p class="panel-desc">Mandatory USCIS rules for foreign civil documents (e.g., Mexican birth certificates).</p>
+            </div>
+          </div>
+
+          <div class="translation-guidance-content">
+            <div class="guidance-rule-box">
+              <p><strong>Federal Rule:</strong> Any document in a foreign language must be accompanied by a full English translation. The translator must sign a statement certifying competence.</p>
+            </div>
+
+            <div class="translation-template-box">
+              <div class="template-header">
+                <span>OFFICIAL CERTIFICATE FORMAT</span>
+                <button type="button" id="copy-translation-template-btn" class="btn btn-xs btn-outline">📋 Copy Template</button>
+              </div>
+              <pre id="translation-template-preview" class="template-code"></pre>
+            </div>
+
+            <ul class="translation-tips-list">
+              <li>✓ Translator cannot be an interested party without certified endorsement.</li>
+              <li>✓ Must translate all stamps, seals, and marginal notations.</li>
+              <li>✓ Notarization is NOT required by USCIS; the signed certificate of competence is sufficient.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Panel 4: Legal Team Contacts -->
+        <section class="panel portal-panel" aria-label="Assigned Legal Team">
+          <div class="panel-header">
+            <div>
+              <span class="section-badge">YOUR TEAM</span>
+              <h2>Assigned Legal Counsel</h2>
+            </div>
+          </div>
+
+          <div class="legal-team-card">
+            <div class="team-member">
+              <div class="team-avatar">⚖️</div>
+              <div>
+                <strong>Managing Attorney Victoria Vance</strong>
+                <p>Supervising Immigration Counsel &bull; State Bar #240987</p>
+              </div>
+            </div>
+            <div class="team-member">
+              <div class="team-avatar">📑</div>
+              <div>
+                <strong>Elena Rostova</strong>
+                <p>Lead Case Paralegal &bull; Lexis &amp; Mendoza Immigration Group</p>
+              </div>
+            </div>
+            <div class="team-contact-meta">
+              <span>Direct Client Line: (555) 987-6543</span>
+              <span>Firm Office: 401 Congress Ave, Suite 2200, Austin, TX</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: EXECUTIVE AUDIT REPORT (Printable / PDF Friendly)              -->
+  <!-- ===================================================================== -->
+  <div id="executive-audit-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-audit-title">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="brand-badge">EXECUTIVE OPERATIONAL AUDIT</span>
+          <h2 id="modal-audit-title">Law Firm Operational Drag &amp; ROI Assessment</h2>
+          <p class="modal-subtitle">Synthesized audit of manual workflows and recommended automation priorities</p>
+        </div>
+        <button type="button" id="close-audit-modal-btn" class="btn-close" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="audit-modal-content">
+        <!-- Rendered by app.js -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="print-audit-btn" class="btn btn-secondary">🖨️ Print / Save PDF</button>
+        <button type="button" id="launch-capability-btn" class="btn btn-gold">🚀 Launch Intake &amp; Document Engine →</button>
+        <button type="button" id="dismiss-audit-modal-btn" class="btn btn-outline">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: ADD DOCUMENT REQUIREMENT                                       -->
+  <!-- ===================================================================== -->
+  <div id="add-doc-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="add-doc-title">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="add-doc-title">Add Required Document Item</h3>
+        <button type="button" id="close-add-doc-modal" class="btn-close" aria-label="Close modal">✕</button>
+      </div>
+      <form id="add-doc-form">
+        <div class="form-group">
+          <label for="new-doc-title">Document Title / Description <span class="required">*</span></label>
+          <input type="text" id="new-doc-title" placeholder="e.g., Joint Residential Lease Agreement" required>
+        </div>
+        <div class="form-group">
+          <label for="new-doc-status">Initial Status <span class="required">*</span></label>
+          <select id="new-doc-status" required>
+            <option value="missing">Missing / Incomplete</option>
+            <option value="requested">Requested from Client</option>
+            <option value="needs_translation">Received - Needs Translation</option>
+            <option value="verified">Verified &amp; Ready</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="new-doc-notes">Notes or USCIS Requirements</label>
+          <textarea id="new-doc-notes" rows="2" placeholder="e.g., Must include signatures of both landlord and spouses."></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="cancel-add-doc-btn" class="btn btn-outline">Cancel</button>
+          <button type="submit" class="btn btn-primary">Add to Checklist</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: LOG FORM I-797C RECEIPT NOTICE                                 -->
+  <!-- ===================================================================== -->
+  <div id="add-notice-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="add-notice-title">
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <div>
+          <span class="brand-badge">USCIS DOCKETING</span>
+          <h3 id="add-notice-title">Log Form I-797C Notice of Action</h3>
+        </div>
+        <button type="button" id="close-add-notice-modal" class="btn-close" aria-label="Close modal">✕</button>
+      </div>
+      <form id="add-notice-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="new-receipt-number">USCIS Receipt Number <span class="required">*</span></label>
+            <input type="text" id="new-receipt-number" placeholder="e.g. IOE0948213401, MSC2490123456" maxlength="13" required style="font-family: monospace; font-weight: 700;">
+            <small class="field-hint">3 letters + 10 digits (e.g. IOE, NBC, MSC, EAC, LIN, SRC, WAC)</small>
+          </div>
+          <div class="form-group">
+            <label for="new-receipt-form">Petition / Form Type <span class="required">*</span></label>
+            <select id="new-receipt-form" required>
+              <option value="Form I-130">Form I-130 (Petition for Alien Relative)</option>
+              <option value="Form I-485">Form I-485 (Application to Register Permanent Residence)</option>
+              <option value="Form I-765">Form I-765 (Employment Authorization)</option>
+              <option value="Form I-131">Form I-131 (Application for Travel Document)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="new-receipt-notice-date">Notice Date <span class="required">*</span></label>
+            <input type="date" id="new-receipt-notice-date" value="2026-08-15" required>
+          </div>
+          <div class="form-group">
+            <label for="new-receipt-priority-date">Priority Date</label>
+            <input type="date" id="new-receipt-priority-date" value="2026-08-12">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="new-receipt-class">Class Preference / Section</label>
+          <input type="text" id="new-receipt-class" placeholder="e.g. Immediate Relative Spouse or Section 245(a)">
+        </div>
+
+        <div class="form-group">
+          <label for="new-receipt-notes">Docket Notes / Service Center Details</label>
+          <textarea id="new-receipt-notes" rows="2" placeholder="e.g. Fee receipt confirmed by NBC lockbox."></textarea>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="cancel-add-notice-btn" class="btn btn-outline">Cancel</button>
+          <button type="submit" class="btn btn-gold">Save Notice to Docket</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="bottom-footer">
+    <div class="footer-content">
+      <p>Lexis &amp; Mendoza Immigration Law Group &bull; Internal Practice Operating System &bull; Synthetic Demonstration Environment &bull; Strict Human Review Preserved</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
